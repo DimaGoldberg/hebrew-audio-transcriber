@@ -1,0 +1,14 @@
+# Recordings and everything derived from them stay local (private content)
+*.wav
+*.WAV
+*.mp3
+*.MP3
+work/
+scenes/
+marked_clips/
+transcript.html
+
+# Python
+.venv/
+__pycache__/
+*.pyc
